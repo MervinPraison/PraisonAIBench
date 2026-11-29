@@ -2,7 +2,7 @@ name: Docs
 on:
   push:
     branches: [main]
-    paths: ['docs/**', 'mkdocs.yml', 'aiui.template.yaml']
+    paths: ['docs/**', 'mkdocs.yml', 'aiui.template.yaml', '.github/workflows/docs.yml']
   schedule:
     - cron: '23 4 * * *'
   workflow_dispatch:
@@ -19,7 +19,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install PraisonAI UI
-        run: pip install aiui
+        run: pip install --upgrade "aiui>=0.3.189"
       - name: Build docs
         run: |
           aiui build --config aiui.template.yaml --output site --minify
