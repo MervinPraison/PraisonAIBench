@@ -15,11 +15,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Install PraisonAI UI
-        run: pip install --upgrade "aiui>=0.3.189"
+        run: pip install --upgrade "aiui[og]>=0.3.211"
       - name: Build docs
         run: |
           aiui build --config aiui.template.yaml --output site --minify

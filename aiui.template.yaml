@@ -12,6 +12,32 @@ site:
   description: Simple LLM Benchmarking Tool using PraisonAI Agents
 seo:
   siteUrl: https://bench.praison.ai
+  siteType: content
+  titleTemplate: '%s | %s'
+  ogImages: true
+  twitter:
+    handle: '@MervinPraison'
+  contentSignals:
+    search: true
+    aiInput: true
+    aiTrain: true
+  organization:
+    name: PraisonAI
+    url: https://praison.ai
+    description: Simple LLM Benchmarking Tool using PraisonAI Agents
+    logo: /og/docs/index.png
+    email: contact@praison.com
+    contactUrl: https://github.com/MervinPraison/PraisonAIBench/issues
+    address:
+      addressCountry: GB
+    sameAs:
+    - https://github.com/MervinPraison/PraisonAIBench
+    - https://pypi.org/project/praisonaibench/
+    - https://x.com/MervinPraison
+    - https://youtube.com/@MervinPraison
+  robots:
+    index: true
+    follow: true
 navigation:
   tabs:
   - tab: Docs
@@ -36,6 +62,12 @@ navigation:
       - features/plugins
       icon: book-open
       prefix: features
+    - group: Info
+      icon: info
+      pages:
+      - about
+      - contact
+      - privacy
 navbar:
   primary:
     type: button
@@ -47,6 +79,17 @@ navbar:
 footer:
   socials:
     github: https://github.com/MervinPraison/PraisonAIBench
+  links:
+  - header: Project
+    items:
+    - label: About
+      href: /docs/about
+    - label: Contact
+      href: /docs/contact
+    - label: Privacy Policy
+      href: /docs/privacy
+    - label: GitHub
+      href: https://github.com/MervinPraison/PraisonAIBench
 search:
   enabled: true
   provider: fusejs
@@ -86,3 +129,10 @@ components:
 routes:
 - match: /docs/**
   template: docs
+redirects:
+- source: /about
+  destination: /docs/about
+- source: /contact
+  destination: /docs/contact
+- source: /privacy
+  destination: /docs/privacy
